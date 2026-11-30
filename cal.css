@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: center;
+    background-color: #0B0B0D;
+    background-image: url("image_20261121_005202.jpg");
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    border: 2px solid #D4AF75;
+    background-color: #0D0D0F;
+    padding: 25px;
+    border-radius: 10px;
+    gap: 20px;
+    max-width: 500px;
+}
+
+#display {
+
+    width: 100%;
+    height: 100px;
+    color: white;
+    border: 2px solid #D4AF75;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 50px;
+    text-align: right;
+}
+
+.operation {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 10px;
+    column-gap: 15px;
+}
+
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 10px;
+    column-gap: 15px;
+}
+
+.row-3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 10px;
+    column-gap: 15px;
+}
+
+.row-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 10px;
+    column-gap: 15px;
+}
+
+.row-5 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 10px;
+    column-gap: 15px;
+}
+
+.equal {
+    grid-column: span 2;
+}
+
+.row {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    gap: 15px;
+}
+
+button {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    border-radius: 17px;
+    border: 1px solid #393333;
+    color: #F5E6C8;
+    padding: 20px;
+    background-color: #202023;
+    font-size: 30px;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+.operator {
+    background-color: #F5B83D;
+    color: #111111;
+}
+
+.clear {
+    background-color: #F5B83D;
+    color: #111111;
+}
+
+.delete {
+    background-color: #202023;
+    color: #F5E6C8;
+}
+
+button:hover {
+
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #D4AF75;
+
+
+}
+
+h2 {
+    color: #D4AF75;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+p {
+    font-size: 15px;
+    color: white;
+    opacity: 0.5;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    button {
+        padding: 3px;
+        height: 55px;
+        font-size: 22px;
+    }
+
+    body {
+        padding: 20px 0;
+    }
+
+    #display {
+        height: 100px;
+        font-size: 50px;
+    }
+}
